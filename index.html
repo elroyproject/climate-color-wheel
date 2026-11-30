@@ -1,0 +1,66 @@
+<!doctype html>
+<!-- ==========================================================================
+     THE CLIMATE COLOR WHEEL
+     ==========================================================================
+     Six ways people care for their communities and the planet, around the
+     Earth. Tap a color to read its card, then take its trail on the
+     Climate Trailway. The colors and their words load live from the
+     Trailway's shared core (climatetrailway.com/core/, see core.js), so
+     the Wheel and the Trail always match. The Climate Color Wheel is run by
+     Elroy Project.
+     ========================================================================== -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Content Security Policy: code, styles, and images may come only from
+     this site, the Climate Trailway (which serves the shared core), and
+     Google Fonts. There are no inline scripts, so no fingerprints to keep
+     up to date. Inline styles are allowed, as on the Trail: the wheel
+     colors itself and its card with them (draw-wheel.js, color-card.js). -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://climatetrailway.com; style-src 'self' 'unsafe-inline' https://climatetrailway.com https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://climatetrailway.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Climate Color Wheel</title>
+<meta name="description" content="Six ways people care for their communities and the planet. Find your color, then put it to work on the Climate Trailway.">
+<link rel="icon" type="image/png" sizes="32x32" href="https://climatetrailway.com/trail/images/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=ADLaM+Display&family=Varela+Round&display=swap" rel="stylesheet">
+<!-- The shared look, from the Climate Trailway's core (see core.js). -->
+<link rel="stylesheet" href="https://climatetrailway.com/core/atlas.css">
+<link rel="stylesheet" href="wheel.css">
+</head>
+<body>
+<header class="page-header">
+    <h1>Climate Color Wheel</h1>
+    <p class="by" id="by"></p>
+    <noscript><p class="no-run">The Climate Color Wheel needs JavaScript to run. Please turn it on, update your browser, or try another device.</p></noscript>
+</header>
+
+<!-- On phones the wheel comes first, with the card just below it; on wider
+     screens the words sit on the left and the wheel on the right
+     (wheel.css). -->
+<main class="wheel-page" id="wheelPage">
+    <div class="wheel-main" id="wheel"></div>
+    <div class="wheel-card" id="wheelCard"></div>
+    <p class="wheel-lead" data-wheel-text="short"></p>
+
+    <div class="wheel-about">
+        <section class="wheel-section">
+            <h2 data-wheel-text="how.title"></h2>
+            <p data-wheel-text="how.body"></p>
+        </section>
+        <section class="wheel-section">
+            <h2 data-wheel-text="why.title"></h2>
+            <p data-wheel-text="why.body"></p>
+        </section>
+    </div>
+
+    <p class="wheel-next">
+        <a class="pill-btn pill-all next-btn" href="wheel-faq.html">Read the Wheel FAQ <span aria-hidden="true">&rarr;</span></a>
+    </p>
+</main>
+
+<footer class="site-foot" id="siteFoot"></footer>
+<script type="module" src="wheel.js"></script>
+</body>
+</html>
