@@ -1,6 +1,8 @@
 # Climate Color Wheel
 > Six ways people care for their communities and the planet.
 
+Live at **https://climatecolorwheel.com**.
+
 The Climate Color Wheel helps people find their color: the strengths they
 already use to care for the world around them. Six colors sit around the
 Earth, each with its archetype (like the Connector or the Navigator) and
@@ -42,6 +44,7 @@ publishes it. After changing the core, check both sites.
 |---|---|
 | `index.html` | The Wheel page |
 | `wheel-faq.html` | The Wheel FAQ |
+| `download.html`, `download.js` | **Download the Wheel**: the whole wheel as a 2400-pixel PNG with a clear background, or an SVG, with its fonts built in. Not linked from the other pages: climatecolorwheel.com/download.html |
 | `core.js` | **The one place the core's address is written for code**, plus the Trail link and the color-name lookup |
 | `draw-wheel.js` | The wheel itself, drawn as SVG from the core's colors (the original brand wheel) |
 | `color-card.js` | The card a color shows, with its button to that color's trail |
@@ -82,8 +85,8 @@ The same as the Climate Trailway's:
 ## Publishing
 
 GitHub Pages serves this repository from the main branch, at the top
-level. `.nojekyll` tells GitHub to serve every file as it is. Add a
-`CNAME` file holding the Wheel's address once it's chosen.
+level, at **https://climatecolorwheel.com**. `CNAME` holds the address,
+and `.nojekyll` tells GitHub to serve every file as it is.
 
 ## Trying it locally
 

@@ -1,0 +1,51 @@
+<!doctype html>
+<!-- Download the Wheel: saves the whole wheel as an SVG or a 2400-pixel
+     PNG (download.js). Not linked from the Wheel's pages; share the
+     address with anyone who needs the image. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Like the Wheel page's policy, plus what the downloads need: fetching
+     the wheel's fonts to build them into the file (connect-src), and
+     drawing the finished file to make the PNG (img-src blob: and data:). -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://climatetrailway.com; style-src 'self' 'unsafe-inline' https://climatetrailway.com https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' blob: data: https://climatetrailway.com; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="robots" content="noindex">
+<title>Download the Wheel | Climate Color Wheel</title>
+<link rel="icon" type="image/png" sizes="32x32" href="https://climatetrailway.com/trail/images/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=ADLaM+Display&family=Varela+Round&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://climatetrailway.com/core/atlas.css">
+<link rel="stylesheet" href="wheel.css">
+</head>
+<body>
+<header class="page-header">
+    <h1>Download the Wheel</h1>
+    <p>The whole <strong>Climate Color Wheel</strong>, as an image file</p>
+</header>
+
+<div class="top-bar">
+    <a href="./" class="btn-small">&larr; Back to the Wheel</a>
+</div>
+
+<main class="page-narrow">
+    <div class="content-card">
+        <fieldset class="dl-choice">
+            <legend class="card-heading">Which wheel?</legend>
+            <label><input type="radio" name="variant" value="brand" checked> The brand wheel, with each color's three words</label>
+            <label><input type="radio" name="variant" value="simple"> The simple ring, with colors and archetypes only</label>
+        </fieldset>
+        <div class="dl-wheel" id="wheel"></div>
+        <p class="dl-buttons">
+            <button type="button" class="pill-btn pill-all" id="dl-png">Download PNG</button>
+            <button type="button" class="btn-small" id="dl-svg">Download SVG</button>
+        </p>
+        <p id="dl-status" role="status">The download is whichever wheel is showing. The PNG is 2400 pixels square with a clear background. The SVG stays sharp at any size.</p>
+    </div>
+</main>
+
+<footer class="site-foot" id="siteFoot"></footer>
+<script type="module" src="download.js"></script>
+</body>
+</html>
