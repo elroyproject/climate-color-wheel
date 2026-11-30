@@ -4,30 +4,31 @@
      ==========================================================================
      Six ways people care for their communities and the planet, around the
      Earth. Tap a color to read its card, then take its trail on the
-     Climate Trailway. The colors and their words load live from the
-     Trailway's shared core (climatetrailway.com/core/, see core.js), so
-     the Wheel and the Trail always match. The Climate Color Wheel is run by
-     Elroy Project.
+     Climate Trailway. The wheel, the colors, and their words load live
+     from the Elroy Project core (core.elroyproject.com/v1/, through
+     elroy-core.js), so the Wheel and every other Elroy Project site always
+     match. The Climate Color Wheel is run by Elroy Project.
      ========================================================================== -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Content Security Policy: code, styles, and images may come only from
-     this site, the Climate Trailway (which serves the shared core), and
-     Google Fonts. There are no inline scripts, so no fingerprints to keep
-     up to date. Inline styles are allowed, as on the Trail: the wheel
-     colors itself and its card with them (draw-wheel.js, color-card.js). -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://climatetrailway.com; style-src 'self' 'unsafe-inline' https://climatetrailway.com https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://climatetrailway.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+     this site, the Elroy Project core, and Google Fonts. There are no inline scripts, so no fingerprints to keep
+     up to date. Inline styles are allowed: the core's wheel colors itself
+     and its card with them. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://core.elroyproject.com; style-src 'self' 'unsafe-inline' https://core.elroyproject.com https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://core.elroyproject.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <title>Climate Color Wheel</title>
 <link rel="canonical" href="https://climatecolorwheel.com/">
 <meta name="description" content="Six ways people care for their communities and the planet. Find your color, then put it to work on the Climate Trailway.">
-<link rel="icon" type="image/png" sizes="32x32" href="https://climatetrailway.com/trail/images/favicon-32.png">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=ADLaM+Display&family=Varela+Round&display=swap" rel="stylesheet">
-<!-- The shared look, from the Climate Trailway's core (see core.js). -->
-<link rel="stylesheet" href="https://climatetrailway.com/core/atlas.css">
+<!-- The Elroy Project core's look, then the Wheel's own. -->
+<link rel="stylesheet" href="https://core.elroyproject.com/v1/atlas.css">
 <link rel="stylesheet" href="wheel.css">
 </head>
 <body>
