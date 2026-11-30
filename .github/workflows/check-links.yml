@@ -1,0 +1,22 @@
+# The weekly link check for climatecolorwheel.com: the Elroy Project
+# core's shared check (elroy-core, .github/workflows/check-links.yml), on
+# this repository's schedule. If a link is broken, it opens an issue here
+# and GitHub emails you. Extra sites to skip go in .lycheeignore.
+# To run it any time: Actions tab > Check links > Run workflow.
+
+name: Check links
+
+on:
+  schedule:
+    - cron: "7 14 * * 1"   # Mondays at 9:07 a.m. Central (8:07 in winter)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    uses: elroyproject/elroy-core/.github/workflows/check-links.yml@main
+    with:
+      site: climatecolorwheel.com
