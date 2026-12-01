@@ -42,7 +42,7 @@ core: **core.elroyproject.com/v1/**.
 | `wheel-faq.html` | The Wheel FAQ |
 | `foot.js` | The FAQ's and 404 page's links and footer |
 | `elroy-core.js` | **The one place the code names the core's address** |
-| `images/` | The Wheel's icon: the six colors in a ring |
+| `images/` | The Wheel's icon (the six colors in a ring), and `share.jpg`, the picture shown when the site or this repository is shared |
 | `404.html` | "Page not found", with the shared footer |
 | `CNAME`, `.nojekyll` | The site's address, and "serve every file as it is" |
 | `.github/workflows/check-links.yml`, `.lycheeignore` | The weekly link check (the core's shared one), and the sites this repository skips |
