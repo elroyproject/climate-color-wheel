@@ -1,4 +1,4 @@
-# The weekly link check for climatecolorwheel.com: the Elroy Project
+# The weekly link check for stewardshipwheel.com: the Elroy Project
 # core's shared check (elroy-core, .github/workflows/check-links.yml), on
 # this repository's schedule. If a link is broken, it opens an issue here
 # and GitHub emails you. Extra sites to skip go in .lycheeignore.
@@ -19,4 +19,4 @@ jobs:
   check:
     uses: elroyproject/elroy-core/.github/workflows/check-links.yml@main
     with:
-      site: climatecolorwheel.com
+      site: stewardshipwheel.com
