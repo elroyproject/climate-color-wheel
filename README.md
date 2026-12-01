@@ -1,13 +1,13 @@
-# Climate Color Wheel
+# Stewardship Wheel
 > Six ways people care for their communities and the planet.
 
-The Climate Color Wheel helps people find their color: the strengths they
+The Stewardship Wheel helps people find their color: the strengths they
 already use to care for the world around them. Six colors sit around the
 Earth, each with its archetype (like the Connector or the Navigator) and
 three words for how it helps. Tap a color to read its card, then take its
 trail on the Climate Trailway.
 
-A project of **Elroy Project**. Live at **https://climatecolorwheel.com**.
+A project of **Elroy Project**. Live at **https://stewardshipwheel.com**.
 
 * **Creator:** Heather Succio
 * **Status:** Restored November 2026
@@ -24,9 +24,9 @@ only what the Wheel adds.
 
 | Address | What it is |
 |---|---|
-| climatecolorwheel.com | **The Wheel.** Tap a color for its card; the card's button opens that color's trail on the Climate Trailway |
-| climatecolorwheel.com/?color=green | Opens with Green's card showing. An archetype works too: `?color=connector` |
-| climatecolorwheel.com/wheel-faq.html | The Wheel FAQ |
+| stewardshipwheel.com | **The Wheel.** Tap a color for its card; the card's button opens that color's trail on the Climate Trailway |
+| stewardshipwheel.com/?color=green | Opens with Green's card showing. An archetype works too: `?color=connector` |
+| stewardshipwheel.com/wheel-faq.html | The Wheel FAQ |
 
 To download the whole wheel as a PNG or SVG, use the brand page in the
 core: **core.elroyproject.com/v1/**.
@@ -72,12 +72,12 @@ close it), and screen readers hear its color and archetype.
 ## Publishing
 
 GitHub Pages serves this repository from the main branch, at the top level,
-at **https://climatecolorwheel.com**. Files keep Windows line endings (CRLF).
+at **https://stewardshipwheel.com**. Files keep Windows line endings (CRLF).
 
 ## Trying it locally
 
 ```
-cd climate-color-wheel
+cd stewardship-wheel
 python3 -m http.server
 ```
 
@@ -88,5 +88,8 @@ since the core loads from core.elroyproject.com.
 
 The Wheel first lived on climatecolor.com, then at stewardshipwheel.com as
 the Stewardship Wheel, and retired in October 2026. It was restored in
-November 2026 from two archives, and its wheel, card, and globe moved into
-the Elroy Project core so every site shares one copy.
+November 2026 from two archives as the Climate Color Wheel, at
+climatecolorwheel.com, and its wheel, card, and globe moved into the Elroy
+Project core so every site shares one copy. In December 2026 it took back
+its original name, the Stewardship Wheel, and its original address,
+stewardshipwheel.com, since the name speaks to its full breadth.

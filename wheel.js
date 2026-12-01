@@ -1,5 +1,5 @@
 /* ==========================================================================
-   THE CLIMATE COLOR WHEEL: fills in the words and draws the wheel
+   THE STEWARDSHIP WHEEL: fills in the words and draws the wheel
    ==========================================================================
    The wheel, the colors, and their words come from the Elroy Project core
    (through elroy-core.js), so the Wheel matches every other Elroy Project

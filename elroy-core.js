@@ -1,7 +1,7 @@
 /* ==========================================================================
    THE ELROY PROJECT CORE, as this site uses it
    ==========================================================================
-   The one place the Climate Color Wheel's code names the core's address.
+   The one place the Stewardship Wheel's code names the core's address.
    Every page imports the core through this file: the colors and their
    words, the wheel itself, the owner (Elroy Project), every Elroy Project
    site's name and address, and the footer every site shares. Each page's

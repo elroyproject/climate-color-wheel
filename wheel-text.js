@@ -20,7 +20,7 @@
 import { PROJECTS, renderSiteFoot } from "./elroy-core.js";
 
 export const WHEEL_TEXT = {
-  short: "The Climate Color Wheel is an interactive tool that can be used to identify the mental, emotional, and practical strengths you use to care for the world around you.",
+  short: "The Stewardship Wheel is an interactive tool that can be used to identify the mental, emotional, and practical strengths you use to care for the world around you.",
   how: {
     title: "How to read it",
     body: "The words in the inner ring of the wheel represent the six core stewardship styles. The words in the outer ring suggest some behaviors, choices, and expressions that can bring each style to life."
@@ -31,7 +31,7 @@ export const WHEEL_TEXT = {
   },
   by: "from {owner}",
   button: key => `Take the ${key} Trail`,
-  label: "The Climate Color Wheel: six colors around the Earth, each with its archetype and three words for how it helps. Tap a color to learn about it and take its trail."
+  label: "The Stewardship Wheel: six colors around the Earth, each with its archetype and three words for how it helps. Tap a color to learn about it and take its trail."
 };
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
