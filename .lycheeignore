@@ -1,0 +1,3 @@
+# Sites the weekly check skips on climatecolorwheel.com, one pattern per
+# line. Font files and saved copies are skipped on every site already, by
+# the core's shared check. None yet.
